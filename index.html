@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>THE GOLD STANDARD - Barber Shop</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-background": "#e2e2e2",
+                      "inverse-primary": "#755b00",
+                      "on-tertiary-fixed": "#1c1b1b",
+                      "background": "#121414",
+                      "on-secondary-fixed": "#1c1b1b",
+                      "surface-container-high": "#282a2b",
+                      "tertiary-container": "#adabab",
+                      "surface-container": "#1e2020",
+                      "error": "#ffb4ab",
+                      "surface-variant": "#333535",
+                      "primary-fixed-dim": "#e6c364",
+                      "on-tertiary-fixed-variant": "#474746",
+                      "tertiary-fixed-dim": "#c8c6c5",
+                      "inverse-on-surface": "#2f3131",
+                      "primary": "#e6c364",
+                      "primary-fixed": "#ffe08f",
+                      "surface-container-lowest": "#0c0f0f",
+                      "on-error": "#690005",
+                      "surface-bright": "#37393a",
+                      "surface-container-low": "#1a1c1c",
+                      "on-secondary-fixed-variant": "#474646",
+                      "on-primary-container": "#503d00",
+                      "secondary": "#c9c6c5",
+                      "on-surface": "#e2e2e2",
+                      "on-tertiary-container": "#40403f",
+                      "outline": "#99907e",
+                      "tertiary-fixed": "#e5e2e1",
+                      "surface-dim": "#121414",
+                      "surface": "#121414",
+                      "secondary-fixed": "#e5e2e1",
+                      "on-primary": "#3d2e00",
+                      "on-secondary": "#313030",
+                      "on-surface-variant": "#d0c5b2",
+                      "secondary-container": "#4a4949",
+                      "secondary-fixed-dim": "#c9c6c5",
+                      "on-tertiary": "#313030",
+                      "error-container": "#93000a",
+                      "tertiary": "#c9c6c6",
+                      "inverse-surface": "#e2e2e2",
+                      "on-primary-fixed-variant": "#584400",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary-container": "#bab8b7",
+                      "primary-container": "#c9a84c",
+                      "outline-variant": "#4d4637",
+                      "surface-container-highest": "#333535",
+                      "surface-tint": "#e6c364",
+                      "on-primary-fixed": "#241a00",
+                      "gold-primary": "#C9A84C",
+                      "whatsapp-green": "#25D366"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "40px",
+                      "container-max": "1200px",
+                      "section-gap-lg": "120px",
+                      "unit": "8px",
+                      "section-gap-sm": "64px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Bebas Neue"
+                      ],
+                      "headline-lg": [
+                              "Bebas Neue"
+                      ],
+                      "display-lg": [
+                              "Bebas Neue"
+                      ],
+                      "label-bold": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Bebas Neue"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "button-text": [
+                              "Bebas Neue"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "72px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-bold": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "36px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "button-text": [
+                              "20px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+      </script>
+<style>
+        body {
+            background-color: #0A0A0A;
+            color: #e2e2e2;
+        }
+      </style>
+</head>
+<body class="antialiased font-body-md text-body-md overflow-x-hidden">
+<!-- 1. STICKY NAVBAR -->
+<header class="fixed top-0 w-full bg-background/95 dark:bg-background/95 shadow-md z-50 border-b border-surface-variant backdrop-blur-sm">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto z-50">
+<a class="flex items-center gap-2 font-headline-md text-headline-md text-primary tracking-widest hover:opacity-90 transition-all" href="#">
+<img alt="Barber Shop Logo" class="h-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_kX4KKgURwYhbSicaC5OKPaEGyoAv5rexrMufR_xDHgTCboddmc8qN_8XnOQq-w5JGl6WPxRXCCZnlSDO75RX8Hph17hIkZ3CRj2UbwE9HStkl6gJAPT_AiQIT9BvSr9nQgHQ47VvP1F2ernMHkxt1RvNlv8LJkjteLhhIJp9cdLpjj4PDaHmm86qQGe1x74GU_fVQAABE3nf3Fuw0_u6aRe2NUW8TwGVok--fVq8our4LCjxkmPcx0DBKWHlo67UlGC_sQqZLKk"/>
+                THE GOLD STANDARD
+            </a>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex gap-8">
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors" href="#servicios">Services</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors" href="#precios">Prices</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors" href="#tienda">Shop</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors" href="#contacto">Contact</a>
+</nav>
+<div class="hidden md:flex items-center gap-4">
+<a class="flex items-center gap-2 border-2 border-primary-container text-on-background px-4 py-2 font-button-text text-button-text hover:bg-primary-container/10 transition-all" href="tel:+123456789">
+<span class="material-symbols-outlined text-[20px]">call</span>
+                    Llamar ahora
+                </a>
+<a class="bg-whatsapp-green text-surface-container-lowest px-6 py-2 font-button-text text-button-text hover:opacity-90 hover:scale-105 transition-all" href="#">
+                    Reservar por WhatsApp
+                </a>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-[32px]">menu</span>
+</button>
+</div>
+</header>
+<!-- 2. HERO -->
+<section class="relative min-h-screen flex items-center justify-center pt-24 px-margin-mobile md:px-margin-desktop">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 z-0">
+<img alt="Barber at work" class="w-full h-full object-cover" data-alt="A high-contrast, moody black and white photograph of a professional barber carefully shaping a client's beard in a dimly lit, luxurious urban barbershop. The scene features deep shadows, sharp textures on the tools, and a single warm, golden overhead light that highlights the barber's concentrated expression and the precision of the cut. The atmosphere is highly masculine, premium, and intense, fitting a 'Gold Standard' brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgJT35dZJTT6CtGpW6ge82NQvGO-pc_bsQrCFTBlgYBmpOdg-haYTm5M_BcEk0IUIqxVADLUuSLp20Bf-_W3pNPGaKO3zeiT7M5oCdRvyYKKzWgDoDeuDnk9EDCoIY81G1GelhX0BLSdNysSilqdpEbTcbHIi8OTGckeX0X49Gz8SKgXBP0QLSioMTiY1OMN4ha_lVPuWzd8XUcTbu8SQRJP5fKN5nTBeI9TGCdeSicrFayxSTIGeS6tXjkzb129CfBXUX4jWMeqc"/>
+<div class="absolute inset-0 bg-gradient-to-b from-[#0A0A0A]/80 via-[#0A0A0A]/60 to-[#0A0A0A]"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto text-center mt-16 md:mt-0">
+<h1 class="font-display-lg text-display-lg md:text-[96px] md:leading-[96px] text-on-background mb-6 drop-shadow-lg">
+                TU MEJOR VERSIÓN <span class="text-primary-container">EMPIEZA AQUÍ</span>
+</h1>
+<p class="font-body-lg text-body-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto mb-10">
+                Cortes modernos, estilo urbano, atención de primera.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="w-full sm:w-auto bg-whatsapp-green text-surface-container-lowest px-8 py-4 font-button-text text-button-text hover:opacity-90 hover:scale-105 transition-all shadow-[0_0_20px_rgba(37,211,102,0.2)]" href="#">
+                    Reservar por WhatsApp
+                </a>
+<a class="w-full sm:w-auto border-2 border-primary-container text-on-background px-8 py-4 font-button-text text-button-text hover:bg-primary-container/10 transition-all" href="#servicios">
+                    Ver servicios y precios
+                </a>
+</div>
+</div>
+</section>
+<!-- 3. SERVICIOS -->
+<section class="py-section-gap-sm md:py-section-gap-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="servicios">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">NUESTROS SERVICIOS</h2>
+<div class="h-1 w-20 bg-primary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-[#1A1A1A] border border-[#2A2A2A] p-6 hover:border-primary-container transition-colors group flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-[40px] text-primary-container mb-4 group-hover:scale-110 transition-transform">content_cut</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2 uppercase">Corte clásico</h3>
+<p class="text-on-surface-variant font-body-md mb-4">Corte a tijera o máquina, lavado y peinado con productos premium.</p>
+</div>
+<div class="mt-auto">
+<p class="font-headline-md text-2xl text-primary-container mb-4 text-right">Desde $25</p>
+<a class="block w-full text-center bg-transparent border border-whatsapp-green text-whatsapp-green px-4 py-2 font-button-text text-button-text hover:bg-whatsapp-green hover:text-[#0A0A0A] transition-all" href="#">
+                        Reservar este servicio
+                    </a>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-[#1A1A1A] border border-[#2A2A2A] p-6 hover:border-primary-container transition-colors group flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-[40px] text-primary-container mb-4 group-hover:scale-110 transition-transform">face</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2 uppercase">Corte + barba</h3>
+<p class="text-on-surface-variant font-body-md mb-4">El servicio completo. Corte de cabello y perfilado de barba con toalla caliente.</p>
+</div>
+<div class="mt-auto">
+<p class="font-headline-md text-2xl text-primary-container mb-4 text-right">Desde $40</p>
+<a class="block w-full text-center bg-transparent border border-whatsapp-green text-whatsapp-green px-4 py-2 font-button-text text-button-text hover:bg-whatsapp-green hover:text-[#0A0A0A] transition-all" href="#">
+                        Reservar este servicio
+                    </a>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-[#1A1A1A] border border-[#2A2A2A] p-6 hover:border-primary-container transition-colors group flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-[40px] text-primary-container mb-4 group-hover:scale-110 transition-transform">Paragraph</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2 uppercase">Diseño de barba</h3>
+<p class="text-on-surface-variant font-body-md mb-4">Alineación, rebaje y cuidado facial para mantener tu barba impecable.</p>
+</div>
+<div class="mt-auto">
+<p class="font-headline-md text-2xl text-primary-container mb-4 text-right">Desde $15</p>
+<a class="block w-full text-center bg-transparent border border-whatsapp-green text-whatsapp-green px-4 py-2 font-button-text text-button-text hover:bg-whatsapp-green hover:text-[#0A0A0A] transition-all" href="#">
+                        Reservar este servicio
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. PRECIOS -->
+<section class="py-section-gap-sm md:py-section-gap-lg px-margin-mobile md:px-margin-desktop bg-[#121212]" id="precios">
+<div class="max-w-container-max mx-auto max-w-3xl">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">PRECIOS TRANSPARENTES, SIN SORPRESAS</h2>
+<div class="h-1 w-20 bg-primary-container mx-auto"></div>
+</div>
+<div class="space-y-6">
+<div class="flex justify-between items-end border-b border-[#333] pb-2">
+<span class="font-headline-md text-2xl text-on-background uppercase tracking-wide">Corte Clásico</span>
+<span class="font-headline-md text-2xl text-primary-container">$25.00</span>
+</div>
+<div class="flex justify-between items-end border-b border-[#333] pb-2">
+<span class="font-headline-md text-2xl text-on-background uppercase tracking-wide">Corte Fade / Desvanecido</span>
+<span class="font-headline-md text-2xl text-primary-container">$30.00</span>
+</div>
+<div class="flex justify-between items-end border-b border-[#333] pb-2">
+<span class="font-headline-md text-2xl text-on-background uppercase tracking-wide">Perfilado de Barba</span>
+<span class="font-headline-md text-2xl text-primary-container">$15.00</span>
+</div>
+<div class="flex justify-between items-end border-b border-[#333] pb-2">
+<span class="font-headline-md text-2xl text-on-background uppercase tracking-wide">Afeitado Tradicional (Navaja + Toalla Caliente)</span>
+<span class="font-headline-md text-2xl text-primary-container">$20.00</span>
+</div>
+</div>
+<div class="mt-12 text-center">
+<a class="inline-flex items-center gap-2 bg-transparent border-2 border-whatsapp-green text-whatsapp-green px-8 py-3 font-button-text text-button-text hover:bg-whatsapp-green/10 transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                    ¿Dudas? Escríbenos por WhatsApp
+                </a>
+</div>
+</div>
+</section>
+<!-- 5. GALERIA -->
+<section class="py-section-gap-sm md:py-section-gap-lg">
+<div class="text-center mb-12 px-margin-mobile">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">NUESTRO TRABAJO HABLA POR NOSOTROS</h2>
+<div class="h-1 w-20 bg-primary-container mx-auto mb-6"></div>
+<p class="font-body-md text-on-surface-variant flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+                Síguenos en Instagram <a class="text-primary-container hover:underline" href="#">@barbershop</a>
+</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-0">
+<div class="aspect-square relative group overflow-hidden">
+<img alt="Gallery image 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up, high-contrast black and white shot of a sharp skin fade haircut. The side profile of a male model highlights the precision of the fade line. Dark background, crisp focus on the hair texture, premium urban aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhWsWBAXuBZWMoKY8EsuKNqHdMcb7101Efp1RMIRp-ep6FPKpRYrSEMJ3ldhAVg0bBvtZK2bAHa_LYJmcRcWeUXujrgq7MGBrdge2h9OdMBIss7uioMq_lvTQH5QTcfWiUqFqYac7y_UHGV7CF2FcUbOWDhOjZWOdizIcc9Xee41QhyN4Ju5Jz3Ko1m1TCbuUEGiVU7pMYeBwdBwLams8E5enY6esYWBsoswQZ3f5kU0RzVVaq-ywtU4cj2mFVPlsoBghdBVHs81U"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden">
+<img alt="Gallery image 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Moody, cinematic shot of a barber applying shaving cream with a traditional brush to a client's beard. Warm spotlighting accents the white cream against the dark shadows of the shop. Professional, luxurious atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBceeGir0fNTKWIh3RlGL_Z5u5Wz2qXT3RGNSmDBdX52SMKkJ7qQ77yktaLVMd6WBHS92QzuERNU1LbcRCvikfhn4NMqz-ZWFFRtwVc-Ug_XFbrc9jixW9YDTe1m0-5Zz8EFjjy72Ejhr7GhufNEGQrA2fgrMSnyqkJywIDyzN_bMO7B5qwTncEJ8ZUwLAxTojF3ZL3xRo1324Ktwi3r1jrXUO7yujjAle-RKEHNHhXyFhrRt7oPPB2RN-_zK_XgOmUSffAqqtPW1Q"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden">
+<img alt="Gallery image 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Detailed shot of a freshly styled classic pompadour haircut on a modern man. High contrast, sharp edges. The lighting emphasizes the shine of the pomade. Dark, gritty yet clean background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGWKM_b7CEmClGz92stpT-gBtckfdQ_FYxP84Glq7W0zVf2PjCvT4r3i_ire7QCYF71zAWIMtzSDrocrko0ymgNejxDc9y_2XGq-TLc4or_P5XYfpjB_HZOLDagE9VVg3evVq9Bft3dSTVs7hxjF56-jEm4YdooLKQHPIEPv0-_GaK7b5U_SAq9q0a0WbLtIlvqaXfn9-_Ho3yn0tvJMKSkx0s4kaXdwE5_fh4klc8iCcvWjTXb-h7hhjYt3ALV0jUu0R5Uqk95Ek"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square relative group overflow-hidden">
+<img alt="Gallery image 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up of professional barber tools resting on a dark wooden surface. A straight razor, metal clippers, and a vintage comb. Moody lighting, sharp shadows, gold standard premium feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCjyGAm9lK8TTvkp_rH_0XBJrc4Xrc2XlgdwZ8DOmVCMFIrqHwequ_qJoY39AKD3wPLMdRsDFkmAqJNbKtYM1FE0o_mPXtDhZxqz6e4sfTkRQiDyYHD-sVFSRY0CIOomXUTz9oHjzoBABQzTHzfCmqqxfLCWc79XgzehUtPnjmqr5cmfFmF56YcS87MOQNesoh96vht79NFdwSC1NR3G_qZ6GUif-FLdPAVPg5DzrRwYd33iV8K92ABJSF4fgUDv5lsEt7qIvJ_R8"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">favorite</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. TIENDA -->
+<section class="py-section-gap-sm md:py-section-gap-lg px-margin-mobile md:px-margin-desktop bg-[#121212] max-w-container-max mx-auto" id="tienda">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">LLEVA EL ESTILO A CASA</h2>
+<div class="h-1 w-20 bg-primary-container mx-auto mb-8"></div>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="bg-primary-container text-[#0A0A0A] px-6 py-2 font-label-bold text-label-bold uppercase tracking-wider">Cabello</button>
+<button class="bg-transparent border border-[#333] text-on-surface-variant px-6 py-2 font-label-bold text-label-bold uppercase tracking-wider hover:border-primary-container transition-colors">Barba</button>
+<button class="bg-transparent border border-[#333] text-on-surface-variant px-6 py-2 font-label-bold text-label-bold uppercase tracking-wider hover:border-primary-container transition-colors">Accesorios</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Product 1 -->
+<div class="bg-[#1A1A1A] border border-[#2A2A2A] group flex flex-col h-full">
+<div class="aspect-square bg-[#0A0A0A] overflow-hidden flex items-center justify-center p-6 relative">
+<img alt="Pomade" class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform" data-alt="A sleek, matte black tin of men's hair pomade with minimal gold typography resting on a dark slate surface. Low-key lighting creates a dramatic, premium product shot emphasizing the texture of the tin." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCteu0LftHU5XHlej8VYDow6Bn97L7ATYOnlFLiwWB2k8bTPecyYZQWeyBAoqA7rlG0Eedf11nYd3RaH-YO9am-1iFrqCZfvduBywc2bD9_aIG1AT394-thIMPDRYrc0kB5d9vpJ0ppd6gO4SqpDQh-hFjf8P6AvrpmdzodR_xFU7J7EWZ3Xlb5qvDyLJdvlv5UecwbvwR7JUuHuTINDX3WAsYdFKuHWZWgdsOhj6A2YEi-zZEgBNbJHea7L94L4KtsdDj3ToLHnjI"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-2xl text-on-background uppercase mb-2">Pomada Mate</h3>
+<p class="font-body-md text-on-surface-variant text-sm mb-4">Fijación fuerte, acabado natural.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-headline-md text-2xl text-primary-container">$22.00</span>
+<a class="flex items-center justify-center w-10 h-10 bg-whatsapp-green text-[#0A0A0A] hover:opacity-90 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="bg-[#1A1A1A] border border-[#2A2A2A] group flex flex-col h-full">
+<div class="aspect-square bg-[#0A0A0A] overflow-hidden flex items-center justify-center p-6 relative">
+<img alt="Beard Oil" class="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform" data-alt="An amber glass dropper bottle of beard oil positioned next to a wooden comb on a textured dark background. Dramatic, shadowy lighting highlights the golden oil inside the bottle, suggesting high-quality natural ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_fqVj2YwpDP-PEDjdse_9HnBJhQ8XfmLKvWCQ1JONh2rY-eSHOI4rruhtGhDyL-CzFgdHRXCkaIxhuJGx6wbUaHzypPr513_DudM_DTJyZpyFwZt-CzjH4lZvzdfPqkurN6bz38jV0Bjm9iIETaSxEUauaSQR8SeBPLgfzHNSReFGyju_QyzdQvB7YEJ29KF6_kCG3RjxnZVH5D96Fd9O-wpPQizkivtgyew0vpVQ-O7Uk0HzW_Ro8q6MICQXffLLltFSNjZM4t8"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-2xl text-on-background uppercase mb-2">Aceite para Barba</h3>
+<p class="font-body-md text-on-surface-variant text-sm mb-4">Hidrata y suaviza. Aroma madera.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-headline-md text-2xl text-primary-container">$18.00</span>
+<a class="flex items-center justify-center w-10 h-10 bg-whatsapp-green text-[#0A0A0A] hover:opacity-90 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. WHY US -->
+<section class="py-section-gap-sm md:py-section-gap-lg px-margin-mobile md:px-margin-desktop bg-[#0A0A0A]">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">¿POR QUÉ BARBER SHOP?</h2>
+<div class="h-1 w-20 bg-primary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="text-center group">
+<div class="w-20 h-20 mx-auto border-2 border-[#333] rounded-full flex items-center justify-center mb-6 group-hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-4xl text-on-background group-hover:text-primary-container transition-colors">verified</span>
+</div>
+<h3 class="font-headline-md text-2xl text-on-background uppercase mb-3">Barberos Certificados</h3>
+<p class="font-body-md text-on-surface-variant">Profesionales con años de experiencia en estilos clásicos y urbanos.</p>
+</div>
+<div class="text-center group">
+<div class="w-20 h-20 mx-auto border-2 border-[#333] rounded-full flex items-center justify-center mb-6 group-hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-4xl text-on-background group-hover:text-primary-container transition-colors">weekend</span>
+</div>
+<h3 class="font-headline-md text-2xl text-on-background uppercase mb-3">Ambiente Premium</h3>
+<p class="font-body-md text-on-surface-variant">Relájate en nuestras sillas vintage con buena música y bebida de cortesía.</p>
+</div>
+<div class="text-center group">
+<div class="w-20 h-20 mx-auto border-2 border-[#333] rounded-full flex items-center justify-center mb-6 group-hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-4xl text-on-background group-hover:text-primary-container transition-colors">science</span>
+</div>
+<h3 class="font-headline-md text-2xl text-on-background uppercase mb-3">Productos de Calidad</h3>
+<p class="font-body-md text-on-surface-variant">Solo utilizamos las mejores marcas para el cuidado de tu cabello y barba.</p>
+</div>
+<div class="text-center group">
+<div class="w-20 h-20 mx-auto border-2 border-[#333] rounded-full flex items-center justify-center mb-6 group-hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-4xl text-on-background group-hover:text-primary-container transition-colors">handshake</span>
+</div>
+<h3 class="font-headline-md text-2xl text-on-background uppercase mb-3">Atención Personalizada</h3>
+<p class="font-body-md text-on-surface-variant">Asesoría de imagen para encontrar el estilo que mejor va contigo.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. TESTIMONIOS -->
+<section class="py-section-gap-sm md:py-section-gap-lg px-margin-mobile md:px-margin-desktop bg-[#121212]">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">LO QUE DICEN NUESTROS CLIENTES</h2>
+<div class="h-1 w-20 bg-primary-container"></div>
+</div>
+<div class="mt-6 md:mt-0 flex items-center gap-2 bg-[#1A1A1A] border border-[#2A2A2A] px-4 py-2">
+<span class="font-headline-md text-xl text-on-background">4.9</span>
+<span class="material-symbols-outlined text-primary-container text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-body-md text-on-surface-variant text-sm ml-2">en Google Maps</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Testimonial 1 -->
+<div class="bg-[#1A1A1A] border border-[#2A2A2A] p-8 relative">
+<div class="absolute left-0 top-8 bottom-8 w-1 bg-primary-container"></div>
+<div class="flex text-primary-container mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-on-background mb-6">"El mejor corte fade que me han hecho. El ambiente es increíble y los barberos muy profesionales. Totalmente recomendado."</p>
+<p class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">- Carlos M.</p>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-[#1A1A1A] border border-[#2A2A2A] p-8 relative">
+<div class="absolute left-0 top-8 bottom-8 w-1 bg-primary-container"></div>
+<div class="flex text-primary-container mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-lg text-on-background mb-6">"Excelente servicio para arreglo de barba. Usan toalla caliente y productos de primera. Se volvió mi barbería de confianza."</p>
+<p class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">- Roberto G.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. CONTACTO -->
+<section class="py-section-gap-sm md:py-section-gap-lg px-margin-mobile md:px-margin-desktop bg-[#0A0A0A]" id="contacto">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">¿LISTO PARA EL CAMBIO?</h2>
+<div class="h-1 w-20 bg-primary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- Info & CTAs -->
+<div class="flex flex-col justify-center">
+<div class="space-y-8 mb-12">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container text-3xl mt-1">location_on</span>
+<div>
+<h4 class="font-headline-md text-2xl text-on-background uppercase mb-1">Ubicación</h4>
+<p class="font-body-md text-on-surface-variant">Av. Principal 123, Centro Urbano.<br/>Ciudad Metropolitana.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container text-3xl mt-1">schedule</span>
+<div>
+<h4 class="font-headline-md text-2xl text-on-background uppercase mb-1">Horarios</h4>
+<p class="font-body-md text-on-surface-variant">Lun - Sáb: 10:00 AM - 8:00 PM<br/>Domingos: Cerrado</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<a class="w-full bg-whatsapp-green text-surface-container-lowest text-center px-8 py-5 font-button-text text-button-text text-xl hover:opacity-90 hover:scale-105 transition-all shadow-lg flex items-center justify-center gap-2" href="#">
+<span class="material-symbols-outlined">chat</span>
+                            Reservar por WhatsApp
+                        </a>
+<div class="flex gap-4">
+<a class="w-1/2 border-2 border-[#333] text-center px-4 py-3 font-button-text text-button-text hover:border-primary-container transition-colors flex items-center justify-center gap-2" href="tel:+123456789">
+<span class="material-symbols-outlined">call</span>
+                                Llamar ahora
+                            </a>
+<a class="w-1/2 border-2 border-[#333] text-center px-4 py-3 font-button-text text-button-text hover:border-primary-container transition-colors flex items-center justify-center gap-2" href="#">
+<span class="material-symbols-outlined">map</span>
+                                Ver ubicación
+                            </a>
+</div>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="bg-[#1A1A1A] border border-[#2A2A2A] h-[400px] lg:h-auto flex items-center justify-center relative overflow-hidden">
+<img alt="Map" class="w-full h-full object-cover opacity-50 grayscale" data-alt="A stylized, high-contrast dark mode map view of a city street intersection. The map is minimalist, primarily deep blacks and dark grays, with a single bright gold pin dropping to mark the location of the barbershop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6UlVsj5VQ0CSujbWYoP65kOvQpcjFbOwwKK_6X1fMafT39W14fDmH0RF21NrORgnzK-EL6_1PLp9jUJiL54VuEDo3NhPQXfhG8k8-ZetxuzHuholtT3kSKP_QiKXdaZGrlLxDdo9Q0MNAL0sHxSKDJPpw3H1G929BrIAbdDVXVPYM7HwMCsEbIy8nlmEeC8rZ37Ya-Ap_kr_1K4Zm0LLvBkXlZsOTW3tXWZzQwPl7rR2SMJVNqokgelap52dX0oe8ZlGRvDhhrig"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-primary-container text-[48px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. FOOTER -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-section-gap-sm px-margin-desktop border-t border-surface-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto mb-12">
+<!-- Brand -->
+<div class="col-span-1 md:col-span-1 flex flex-col items-start">
+<a class="flex items-center gap-2 font-headline-md text-headline-md text-primary tracking-widest hover:opacity-90 transition-all mb-4" href="#">
+<img alt="Barber Shop Logo" class="h-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_kX4KKgURwYhbSicaC5OKPaEGyoAv5rexrMufR_xDHgTCboddmc8qN_8XnOQq-w5JGl6WPxRXCCZnlSDO75RX8Hph17hIkZ3CRj2UbwE9HStkl6gJAPT_AiQIT9BvSr9nQgHQ47VvP1F2ernMHkxt1RvNlv8LJkjteLhhIJp9cdLpjj4PDaHmm86qQGe1x74GU_fVQAABE3nf3Fuw0_u6aRe2NUW8TwGVok--fVq8our4LCjxkmPcx0DBKWHlo67UlGC_sQqZLKk"/>
+</a>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">El estándar de oro en barbería urbana y cuidado masculino.</p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</div>
+<!-- Links -->
+<div class="col-span-1">
+<h4 class="font-label-bold text-label-bold text-on-background uppercase mb-4 tracking-widest">Navegación</h4>
+<ul class="space-y-3">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#servicios">Servicios</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#precios">Precios</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#tienda">Tienda</a></li>
+</ul>
+</div>
+<!-- Horarios -->
+<div class="col-span-1">
+<h4 class="font-label-bold text-label-bold text-on-background uppercase mb-4 tracking-widest">Horarios</h4>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+<li>Lun - Vie: 10am - 8pm</li>
+<li>Sábados: 9am - 7pm</li>
+<li>Domingos: Cerrado</li>
+</ul>
+</div>
+<!-- Contacto Footer -->
+<div class="col-span-1">
+<h4 class="font-label-bold text-label-bold text-on-background uppercase mb-4 tracking-widest">Contacto</h4>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">call</span> +1 234 567 890</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">mail</span> info@thegoldstandard.com</li>
+</ul>
+</div>
+</div>
+<!-- Copyright -->
+<div class="max-w-container-max mx-auto pt-8 border-t border-[#2A2A2A] flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">© 2024 THE GOLD STANDARD BARBER SHOP. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-4">
+<a class="font-body-md text-body-md text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Booking Policy</a>
+</div>
+</div>
+</footer>
+<!-- Floating WhatsApp -->
+<a class="fixed bottom-6 right-6 z-50 bg-whatsapp-green w-14 h-14 rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(37,211,102,0.3)] hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined text-white text-[32px]">chat</span>
+</a>
+<!-- Sticky Call Bar Mobile (Optional fallback based on guidelines) -->
+<div class="md:hidden fixed bottom-0 w-full flex z-40 border-t border-[#333]">
+<a class="flex-1 bg-[#0A0A0A] text-primary-container py-4 flex items-center justify-center gap-2 font-button-text text-button-text" href="tel:+123456789">
+<span class="material-symbols-outlined">call</span> Call
+        </a>
+<a class="flex-1 bg-whatsapp-green text-[#0A0A0A] py-4 flex items-center justify-center gap-2 font-button-text text-button-text" href="#">
+<span class="material-symbols-outlined">chat</span> WhatsApp
+        </a>
+</div>
+</body></html>
